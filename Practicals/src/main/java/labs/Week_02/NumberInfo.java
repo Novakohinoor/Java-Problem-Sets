@@ -6,25 +6,24 @@ public class NumberInfo {
 	public NumberInfo(int limit) 
 	{
 		super();
-		limit = limit;
-		value = 0;
+		this.limit = limit;
+		this.value = 0;
 		
 	}
 	
 	
 	public int getValue() {
-		return value;
+		return this.value;
 	}
 
 
-	public void setValue(int value) {
-		this.value = value;
-	}
+	
 
 
 	public void increment()
 	{
-		
+		this.value++;
+		this.value = (this.value) % limit;
 	}
 
 }
