@@ -1,7 +1,6 @@
 package ProblemSet_2a;
 
 public class Student {
-	
 	String forename;
 	String surname;
 	int age;
