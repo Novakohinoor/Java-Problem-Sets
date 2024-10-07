@@ -16,5 +16,4 @@ public class Food {
 		return name;
 	}
 
-	
 }
