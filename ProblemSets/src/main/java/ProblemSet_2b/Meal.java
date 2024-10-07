@@ -5,7 +5,7 @@ public class Meal {
 	Food dessert;
 
 	public Meal(Food mainCourse, Food dessert) {
-		
+		super();
 		this.mainCourse = mainCourse;
 		this.dessert = dessert;
 	}

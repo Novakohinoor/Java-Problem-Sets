@@ -1,7 +1,7 @@
 package ProblemSet_2c;
 
 public class Module {
-	final String NAME = "COM1027";
+	final String NAME = "COM1027"; //constant (value never changes)
 	private Assessment assessment1;
 	private Assessment assessment2;
 	private Assessment assessment3;
