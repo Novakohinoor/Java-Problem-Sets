@@ -18,7 +18,7 @@ public double calculateTax() {
 		return (BASIC_RATE-PERSONAL_ALLOWANCE)*0.2 +(salary - BASIC_RATE)*0.4;
 	}
 	else  if(salary >= HIGHER_RATE) {
-		return (BASIC_RATE-PERSONAL_ALLOWANCE)*0.2 +(HIGHER_RATE - BASIC_RATE)*0.4+(salary - HIGHER_RATE)*0.45;
+		return (BASIC_RATE-PERSONAL_ALLOWANCE)*0.2+(HIGHER_RATE - BASIC_RATE)*0.4+(salary - HIGHER_RATE)*0.45;
 	}
 	else {
 		return salary*0;

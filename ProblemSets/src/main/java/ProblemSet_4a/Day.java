@@ -4,6 +4,7 @@ public class Day {
 private String name;
 private Session[] sessions;
 private Session me;
+private int indexname;
 public Day(String name) {
 	this.name = name;
 	this.sessions = new Session[4];
@@ -13,17 +14,23 @@ public void setName(String name) {
 }
 public void setSessions(Session[] sessions) {
 	this.sessions = sessions;
+	
 }
-public String ToString()
+public String toString()
 {
-	return me.getSessionName() + ": " + me.getStartTime()+ " - " + me.getEndTime();
+	String output;
+	for(int i = 0; i < sessions.length; i++) {
+	output = sessions[i].getSessionName() + ": " + sessions[i].getStartTime() + " - " + sessions[i].getEndTime();
+	}
+	return output;
 }
 public void display() {
-	System.out.println(ToString());
+	System.out.println(toString());
 }
 public void setSession(int index, String moduleName, int startTime, int endTime) {
 	
-	sessions[index] = new Session(moduleName, startTime, endTime);	
+	sessions[index] = new Session(moduleName, startTime, endTime); //this all is the session(the data type that this array could only accept) info
+	indexname = index;
 }
 public String getName() {
 	return name;
