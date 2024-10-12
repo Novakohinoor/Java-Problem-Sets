@@ -18,11 +18,12 @@ public void setSessions(Session[] sessions) {
 }
 public String toString()
 {
-	String output;
-	for(int i = 0; i < sessions.length; i++) {
-	output = sessions[i].getSessionName() + ": " + sessions[i].getStartTime() + " - " + sessions[i].getEndTime();
+	String output = "";
+	for(int i = 0; i < indexname + 1; i = i + 1) {
+	output += sessions[i].getSessionName() + ": " + sessions[i].getStartTime() + " - " + sessions[i].getEndTime() + "\n";
 	}
 	return output;
+	
 }
 public void display() {
 	System.out.println(toString());
