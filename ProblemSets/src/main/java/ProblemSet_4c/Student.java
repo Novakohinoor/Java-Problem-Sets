@@ -6,19 +6,19 @@ private String surname;
 private Module[] modules;
 private int indexname;
 public Student(char initial, String surname) {		
-this.initial = initial;
-this.surname = surname;
-modules = new Module[20];
+    this.initial = initial;
+    this.surname = surname;
+    modules = new Module[20];
 }
 public String getStudentDetails() {
-return initial +". " + surname + " " + calculateYearAverage() + "%";
+return initial + ". " + surname + " " + calculateYearAverage() + "%";
 }
 public int calculateYearAverage() {
 	int output = 0;
 	for (int i = 0; i < indexname + 1; i++) {
 		output += modules[i].getAverage();
 	}
-	return output/(indexname + 1);
+	return output / (indexname + 1);
 }
 public String displayArray() {
 	String output = "";

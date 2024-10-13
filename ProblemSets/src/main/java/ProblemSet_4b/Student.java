@@ -5,7 +5,7 @@ private char initial;
 private String surname;
 
 public Student(char initial, String surname) {
-	this.initial = initial;
+    this.initial = initial;
 	this.surname = surname;
 }
 public String getStudentDetails() {
