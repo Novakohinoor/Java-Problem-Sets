@@ -3,7 +3,6 @@ package ProblemSet_4a;
 public class Day {
 private String name;
 private Session[] sessions;
-private Session me;
 private int indexname;
 public Day(String name) {
 	this.name = name;
@@ -23,7 +22,6 @@ public String toString()
 	output += sessions[i].getSessionName() + ": " + sessions[i].getStartTime() + " - " + sessions[i].getEndTime() + "\n";
 	}
 	return output;
-	
 }
 public void display() {
 	System.out.println(toString());

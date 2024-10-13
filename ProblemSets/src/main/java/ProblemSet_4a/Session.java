@@ -10,31 +10,22 @@ public Session(String sessionName, int startTime, int endTime) {
 	this.startTime = startTime;
 	this.endTime = endTime;
 }
-
 public void setSessionName(String sessionName) {
 	this.sessionName = sessionName;
 }
-
 public void setStartTime(int startTime) {
 	this.startTime = startTime;
 }
-
 public void setEndTime(int endTime) {
 	this.endTime = endTime;
 }
-
 public String getSessionName() {
 	return sessionName;
 }
-
 public int getStartTime() {
 	return startTime;
 }
-
 public int getEndTime() {
 	return endTime;
 }
-
-
-
 }
