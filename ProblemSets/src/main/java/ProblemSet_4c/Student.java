@@ -5,7 +5,7 @@ private char initial;
 private String surname;
 private Module[] modules;
 private int indexname;
-public Student(char initial, String surname) {		
+public Student(char initial, String surname) {
     this.initial = initial;
     this.surname = surname;
     modules = new Module[20];
