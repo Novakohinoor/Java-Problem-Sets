@@ -13,7 +13,7 @@ public void addPizza(Pizza pizza) {
 	pizzas.add(pizza);
 }
 public double calculateTotal() {
-	int cost = 0;
+	double cost = 0;
 	for (Pizza i : pizzas) { //foreach loop
 	cost +=	i.calculateCost();
 	}
@@ -22,7 +22,6 @@ public double calculateTotal() {
 public String printReceipt() { //"Customer: M. Zaid\n" + "Number of Pizzas: 4\n" + "Total Cost: 47.96"
 	return "Customer: " + customer.toString() + "\n" +  "Number of Pizzas: " + howManyPizzasInOrder() + "\n"
 			+ "Total Cost: " + calculateTotal();
-	
 }
 public int howManyPizzasInOrder() {
 	int output = 0;
@@ -30,6 +29,13 @@ public int howManyPizzasInOrder() {
 		if (pizzas.get(i) != null) {
 		output++;
 		}
+	}
+	return output;
+}
+public String output() {
+	String output = "";
+	for (Pizza i : pizzas) {
+		output += i.printToppings();
 	}
 	return output;
 }
