@@ -19,7 +19,7 @@ public double calculateTotal() {
 	}
 	return cost;
 }
-public String printReceipt() { //"Customer: M. Zaid\n" + "Number of Pizzas: 4\n" + "Total Cost: 47.96"
+public String printReceipt() {
 	return "Customer: " + customer.toString()
 	+ "\n" +  "Number of Pizzas: "
 	+ howManyPizzasInOrder() + "\n"

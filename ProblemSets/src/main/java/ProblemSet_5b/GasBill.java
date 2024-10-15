@@ -24,7 +24,8 @@ public String displayAccountDetails() {
 	+ displayAmountDue();
 	} else {
 		return  "Gas Bill\n" + " Account Number:Invalid Account\n"
-				+ " Customer:" + getCustomer() + "\n" + displayAmountDue();
+				+ " Customer:" + getCustomer() + "\n"
+				+ displayAmountDue();
 	}
 }
 public String displayAmountDue() {
