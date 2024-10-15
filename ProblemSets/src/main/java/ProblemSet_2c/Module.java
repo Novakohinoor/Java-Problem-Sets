@@ -1,7 +1,7 @@
 package ProblemSet_2c;
 
 public class Module {
-	final String NAME = "COM1027"; //constant (value never changes)
+	private static final String name = "COM1027";//constant (value never changes)
 	private Assessment assessment1;
 	private Assessment assessment2;
 	private Assessment assessment3;
@@ -11,10 +11,10 @@ public class Module {
 		assessment3 = a3;
 	}
 	public double calculateAverage() {
-		return ((assessment1.getMark() * 0.2) + (assessment2.getMark() * 0.2) + 
-				(assessment3.getMark() * 0.6));
+		return ((assessment1.getMark() * 0.2) + (assessment2.getMark() * 0.2)
+				+ (assessment3.getMark() * 0.6));
 	}
 	public String toString() {
-		return NAME + " (" + calculateAverage() + "%)";
+		return name + " (" + calculateAverage() + "%)";
 	}
 }

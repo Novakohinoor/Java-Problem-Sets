@@ -14,8 +14,8 @@ public class Student {
 		return age;
 	}
 	public String getFullname() {
-		String Name = forename + " " +surname;
-		return Name;
+		String name = forename + " " + surname;
+		return name;
 	}
 	public void setAge(int age) {
 		this.age = age;
