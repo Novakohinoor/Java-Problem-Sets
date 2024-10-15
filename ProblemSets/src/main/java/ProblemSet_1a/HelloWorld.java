@@ -2,7 +2,7 @@ package ProblemSet_1a;
 
 public class HelloWorld {
 	private String word;
-	public HelloWorld (String string) {
+	public HelloWorld(String string) {
 	   word = string;
 	}
 	public String display() {

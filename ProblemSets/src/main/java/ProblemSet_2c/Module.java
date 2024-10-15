@@ -10,12 +10,11 @@ public class Module {
 		assessment2 = a2;
 		assessment3 = a3;
 	}
-	
 	public double calculateAverage() {
-		return ((assessment1.getMark()*0.2)+(assessment2.getMark()*0.2)+(assessment3.getMark()*0.6));
+		return ((assessment1.getMark() * 0.2) + (assessment2.getMark() * 0.2) + 
+				(assessment3.getMark() * 0.6));
 	}
 	public String toString() {
-		return NAME + " (" + calculateAverage()+ "%)";
+		return NAME + " (" + calculateAverage() + "%)";
 	}
-
 }

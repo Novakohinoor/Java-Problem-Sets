@@ -1,10 +1,10 @@
 package ProblemSet_2a;
 
 public class Student {
-	String forename;
-	String surname;
-	int age;
-	public Student (String forename, String surname, int age) {
+	private String forename;
+	private String surname;
+	private int age;
+	public Student(String forename, String surname, int age) {
 		super();
 		this.forename = forename;
 		this.surname = surname;
@@ -14,7 +14,7 @@ public class Student {
 		return age;
 	}
 	public String getFullname() {
-		String Name = forename +" "+surname;
+		String Name = forename + " " +surname;
 		return Name;
 	}
 	public void setAge(int age) {

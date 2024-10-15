@@ -1,8 +1,8 @@
 package ProblemSet_2b;
 
 public class Food {
-	String name;
-	double amountOfSugar;
+	private String name;
+	private double amountOfSugar;
 	public Food(String Fname, double amtofsugar) {
 		name = Fname;
 		amountOfSugar = amtofsugar;
