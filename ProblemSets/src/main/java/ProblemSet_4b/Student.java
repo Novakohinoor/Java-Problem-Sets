@@ -9,6 +9,6 @@ public Student(char initial, String surname) {
 	this.surname = surname;
 }
 public String getStudentDetails() {
-	return initial +". " + surname + "\n";
+	return initial + ". " + surname + "\n";
 }
 }

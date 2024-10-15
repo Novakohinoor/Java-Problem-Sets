@@ -4,7 +4,7 @@ public class Classroom {
 private String room;
 private static final int CAPACITY = 20;
 private Student[] maxStudents;
-private int Indexname;
+private int indexname;
 
 public Classroom(String room) {
 	this.room = room;
@@ -12,28 +12,26 @@ public Classroom(String room) {
 }
 public void addStudents(int index, char initial, String surname) {
 	maxStudents[index] = new Student(initial, surname);
-	Indexname = index;
+	indexname = index;
 }
 public String getSummary() {
-	if(maxStudents[Indexname] != null) {
+	if (maxStudents[indexname] != null) {
 		String output = "";
-		for(int i = 0; i < Indexname + 1; i++) {
+		for (int i = 0; i < indexname + 1; i++) {
 		output += maxStudents[i].getStudentDetails();
 		}
 		return output;
-	}
-	else {
+	} else {
 		return "No students added";
 	}
 }
 public int howManyStudents() {
-	return Indexname + 1;
+	return indexname + 1;
 }
 public String getRoom() {
 	return room;
 }
 public int getCapacity() {
 	return CAPACITY;
-	
 }
 }

@@ -13,13 +13,13 @@ public void setName(String name) {
 }
 public void setSessions(Session[] sessions) {
 	this.sessions = sessions;
-	
 }
-public String toString()
-{
+public String toString() {
 	String output = "";
-	for(int i = 0; i < indexname + 1; i = i + 1) {
-	output += sessions[i].getSessionName() + ": " + sessions[i].getStartTime() + " - " + sessions[i].getEndTime() + "\n";
+	for (int i = 0; i < indexname + 1; i = i + 1) {
+	output += sessions[i].getSessionName() + ": "
+	+ sessions[i].getStartTime() + " - "
+			+ sessions[i].getEndTime() + "\n";
 	}
 	return output;
 }
@@ -27,8 +27,8 @@ public void display() {
 	System.out.println(toString());
 }
 public void setSession(int index, String moduleName, int startTime, int endTime) {
-	
-	sessions[index] = new Session(moduleName, startTime, endTime); //this all is the session(the data type that this array could only accept) info
+	sessions[index] = new Session(moduleName,
+			startTime, endTime);
 	indexname = index;
 }
 public String getName() {
