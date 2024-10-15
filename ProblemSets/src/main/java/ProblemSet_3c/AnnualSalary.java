@@ -11,7 +11,7 @@ public class AnnualSalary {
 		if (salary >= PERSONAL_ALLOWANCE && salary <= BASIC_RATE) {
 			return (salary - PERSONAL_ALLOWANCE) * 0.2;
 		} else if (salary >= BASIC_RATE && salary <= HIGHER_RATE) {
-			return (BASIC_RATE - PERSONAL_ALLOWANCE) 
+			return (BASIC_RATE - PERSONAL_ALLOWANCE)
 					* 0.2 + (salary - BASIC_RATE) * 0.4;
 		} else  if (salary >= HIGHER_RATE) {
 			return (BASIC_RATE - PERSONAL_ALLOWANCE) * 0.2
@@ -20,7 +20,7 @@ public class AnnualSalary {
 					* 0.45;
 		} else {
 			return salary * 0;
-		}	
+		}
 	}
 	public double getSalary() {
 		return salary;

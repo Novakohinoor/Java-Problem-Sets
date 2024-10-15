@@ -19,13 +19,13 @@ public class Employee {
 	}
 	private boolean eligibleForBonus() {
 		if (salary.getSalary() > 40000) {
-			return true;
+			return eligibleForBonus();
 		} else {
 			return false;
 		}
 	}
 	public String toString() {
-		if(eligibleForBonus() == true) {
+		if (eligibleForBonus()) {
 		return surname + ", " + forename + " (" + id + "): "
 		+ companyPosition.getRoleName() + " at £" + salary.getSalary()
 		+ " (£" + salary.calculateTax()
@@ -36,7 +36,7 @@ public class Employee {
 		+ " (£" + salary.calculateTax()
 		+ " tax) and is not eligible for bonus.";
 		}
-	}	
+	}
 	public int getId() {
 		return id;
 	}
