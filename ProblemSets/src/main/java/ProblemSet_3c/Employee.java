@@ -19,10 +19,9 @@ public class Employee {
 	}
 	private boolean eligibleForBonus() {
 		if (salary.getSalary() > 40000) {
-			return eligibleForBonus();
-		} else {
-			return false;
+			return true;
 		}
+		return false;
 	}
 	public String toString() {
 		if (eligibleForBonus()) {
