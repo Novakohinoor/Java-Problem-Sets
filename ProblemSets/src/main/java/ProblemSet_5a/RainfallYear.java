@@ -9,17 +9,17 @@ public RainfallYear(int year) {
 }
 public double calculateMeanRainfall() {
 	double output = 0;
-	for(int i = 0; i < rainfallMonths.length; i++) {
+	for (int i = 0; i < rainfallMonths.length; i++) {
 		output += rainfallMonths[i];
 	}
 	return output / rainfallMonths.length;
 }
 public double calculateHighestRainfall() { //linear search for highest value
 	double output = 0;
-	for(int i = 0; i < rainfallMonths.length; i++) {
-		if(rainfallMonths[i] > output) {
+	for (int i = 0; i < rainfallMonths.length; i++) {
+		if (rainfallMonths[i] > output) {
 		  output = rainfallMonths[i];
-		}	
+		}
 }
 	return output;
 }
@@ -27,7 +27,7 @@ public void enterData(double[] rainfall) {
 	rainfallMonths = rainfall;
 }
 public double getRainfallMonth(String month) {
-	switch(month) {
+	switch (month) {
 	case "JANUARY":
 		return rainfallMonths[0];
 	case "FEBRUARY":

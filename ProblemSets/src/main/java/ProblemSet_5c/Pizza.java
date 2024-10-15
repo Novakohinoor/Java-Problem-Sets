@@ -12,7 +12,7 @@ public String printToppings() {
 String output = "";
 for (int i = 0; i < toppings.length; i++) {
 	output += toppings[i];
-	if(i < toppings.length - 1) {
+	if (i < toppings.length - 1) {
 	output += ",";
 	}
 }
@@ -20,9 +20,8 @@ return output;
 }
 public double calculateCost() {
 int occupied = 0;
-for(int i = 0; i <toppings.length; i++)
-{
-	if(toppings[i] != null) {
+for (int i = 0; i < toppings.length; i++) {
+	if (toppings[i] != null) {
 		occupied++;
 	}
 }

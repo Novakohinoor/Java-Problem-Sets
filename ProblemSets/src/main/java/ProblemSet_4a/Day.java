@@ -26,7 +26,8 @@ public String toString() {
 public void display() {
 	System.out.println(toString());
 }
-public void setSession(int index, String moduleName, int startTime, int endTime) {
+public void setSession(int index, String moduleName, int startTime,
+		int endTime) {
 	sessions[index] = new Session(moduleName,
 			startTime, endTime);
 	indexname = index;

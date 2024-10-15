@@ -10,20 +10,19 @@ public GasBill(String accountNumber, double amount, Customer customer) {
 	this.customer = customer;
 }
 public boolean checkAccountAccuracy(String accountNumber) {
-	if(accountNumber.charAt(0) == 'G' && accountNumber.charAt(5) == '-'
+	if (accountNumber.charAt(0) == 'G' && accountNumber.charAt(5) == '-'
 			&& accountNumber.charAt(10) == '-') {
 		return true;
 	}
-	else {
-		return false;
-	}
+	return false;
 }
 public String displayAccountDetails() {
 	if (checkAccountAccuracy(accountNumber)) {
-		return "Gas Bill\n" + " Account Number:" + getAccountNumber() + "\n"
-				+ " Customer:" + getCustomer() + "\n" + displayAmountDue();
-	}
-	else {
+		return "Gas Bill\n" + " Account Number:"
+	+ getAccountNumber() + "\n"
+	+ " Customer:" + getCustomer() + "\n"
+	+ displayAmountDue();
+	} else {
 		return  "Gas Bill\n" + " Account Number:Invalid Account\n"
 				+ " Customer:" + getCustomer() + "\n" + displayAmountDue();
 	}

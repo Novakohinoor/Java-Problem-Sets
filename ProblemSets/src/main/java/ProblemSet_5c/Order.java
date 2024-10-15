@@ -20,12 +20,14 @@ public double calculateTotal() {
 	return cost;
 }
 public String printReceipt() { //"Customer: M. Zaid\n" + "Number of Pizzas: 4\n" + "Total Cost: 47.96"
-	return "Customer: " + customer.toString() + "\n" +  "Number of Pizzas: " + howManyPizzasInOrder() + "\n"
-			+ "Total Cost: " + calculateTotal();
+	return "Customer: " + customer.toString()
+	+ "\n" +  "Number of Pizzas: "
+	+ howManyPizzasInOrder() + "\n"
+	+ "Total Cost: " + calculateTotal();
 }
 public int howManyPizzasInOrder() {
 	int output = 0;
-	for (int i = 0; i < pizzas.size(); i++ ) {
+	for (int i = 0; i < pizzas.size(); i++) {
 		if (pizzas.get(i) != null) {
 		output++;
 		}
