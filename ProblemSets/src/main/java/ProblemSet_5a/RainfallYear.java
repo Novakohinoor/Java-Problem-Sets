@@ -16,9 +16,9 @@ public double calculateMeanRainfall() {
 }
 public double calculateHighestRainfall() { //linear search for highest value
 	double output = 0;
-	for (int i = 0; i < rainfallMonths.length; i++) {
-		if (rainfallMonths[i] > output) {
-		  output = rainfallMonths[i];
+	for (double i : rainfallMonths) {
+		if (i > output) {
+		  output = i;
 		}
 }
 	return output;
