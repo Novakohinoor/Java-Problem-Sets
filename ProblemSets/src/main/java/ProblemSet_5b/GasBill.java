@@ -10,8 +10,8 @@ public GasBill(String accountNumber, double amount, Customer customer) {
 	this.customer = customer;
 }
 public boolean checkAccountAccuracy(String accountNumber) {
-	if (accountNumber.charAt(0) == 'G' && accountNumber.charAt(5) == '-'
-			&& accountNumber.charAt(10) == '-') {
+	String CorrectOutput = "^G[0-9]{4}-[0-9]{4}-[0-9]{4}";
+	if (accountNumber.matches(CorrectOutput)) {
 		return true;
 	}
 	return false;
