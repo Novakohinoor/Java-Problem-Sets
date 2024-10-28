@@ -5,7 +5,7 @@ public class AnnualSalary {
 	private static final double PERSONAL_ALLOWANCE = 12570;
 	private static final double BASIC_RATE = 50270;
 	private static final double HIGHER_RATE = 125140;
-	public AnnualSalary() {
+	public AnnualSalary() { 
 	}
 	public double calculateTax() {
 		if (salary >= PERSONAL_ALLOWANCE && salary <= BASIC_RATE) {

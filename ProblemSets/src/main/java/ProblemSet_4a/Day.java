@@ -11,9 +11,6 @@ public Day(String name) {
 public void setName(String name) {
 	this.name = name;
 }
-public void setSessions(Session[] sessions) {
-	this.sessions = sessions;
-}
 public String toString() {
 	String output = "";
 	for (int i = 0; i < indexname + 1; i = i + 1) {
