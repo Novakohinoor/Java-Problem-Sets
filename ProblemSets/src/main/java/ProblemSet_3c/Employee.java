@@ -28,7 +28,7 @@ public class Employee {
 		return surname + ", " + forename + " (" + id + "): "
 		+ companyPosition.getRoleName() + " at £" + salary.getSalary()
 		+ " (£" + salary.calculateTax()
-		+ " tax) and is eligible for bonus."; 
+		+ " tax) and is eligible for bonus.";
 		} else {
 			return surname + ", " + forename + " (" + id + "): "
 		+ companyPosition.getRoleName() + " at £" + salary.getSalary()
