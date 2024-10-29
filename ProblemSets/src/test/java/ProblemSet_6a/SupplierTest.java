@@ -15,7 +15,6 @@ public class SupplierTest {
 	} catch (IllegalArgumentException e) {
 	}
     }
-
     @Test
     public void testSupplierValid() {
 	Supplier supplier = new Supplier("Bloggs", "01483681234");
