@@ -13,10 +13,12 @@ public void setName(String name) {
 }
 public String toString() {
 	String output = "";
-	for (int i = 0; i < indexname + 1; i = i + 1) {
-	output += sessions[i].getSessionName() + ": "
-	+ sessions[i].getStartTime() + " - "
-			+ sessions[i].getEndTime() + "\n";
+	for (Session i : sessions) {
+		if (i != null) {
+	output += i.getSessionName() + ": "
+	+ i.getStartTime() + " - "
+			+ i.getEndTime() + "\n";
+	}
 	}
 	return output;
 }
