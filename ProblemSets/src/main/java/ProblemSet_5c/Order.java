@@ -14,7 +14,7 @@ public void addPizza(Pizza pizza) {
 }
 public double calculateTotal() {
 	double cost = 0;
-	for (Pizza i : pizzas) { //foreach loop
+	for (Pizza i : pizzas) { /*foreach loop*/
 	cost +=	i.calculateCost();
 	}
 	return cost;
