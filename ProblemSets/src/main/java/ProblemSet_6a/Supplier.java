@@ -3,7 +3,7 @@ package ProblemSet_6a;
 public class Supplier {
 private String name;
 private String phone;
-private static final String PHONE_PATTERN = "01483"
+private static final String PHONE_PATTERN = "01483-?"
 + "[0-9]{6}";
 public Supplier(String name, String phone) {
 	if (!phone.matches(PHONE_PATTERN)) {

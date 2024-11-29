@@ -28,21 +28,21 @@ public String getColours() {
 		    break;
 		  }
 		}
-	String output = "";
+	StringBuilder str = new StringBuilder();
 	if(!empty) {
 	for (int i = 0; i < primaryColours.length; i++) {
 		if (primaryColours[i] != null) {
-		output += primaryColours[i];
+		str.append(primaryColours[i]);
 		if (primaryColours[i+1] != null) {
-			output += ", ";
+			str.append(", ");
 		}
 	}
 	}
 	}
 	else {
-		output += "No colours added";
+		str.append("No colours added");
 	}
-	return output;
+	return str.toString();
 } 
 public String display() {
 	return getColours() + " = " + mixColours();
