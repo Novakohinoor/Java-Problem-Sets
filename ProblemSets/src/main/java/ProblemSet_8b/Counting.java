@@ -18,7 +18,7 @@ public String readTextFile(String file) {
 	}
 	readfile.close();
 	return fileread.toString();
-	} catch (FileNotFoundException e) {	
+	} catch (FileNotFoundException e) {
 			return "file not found";
 	}
 }
