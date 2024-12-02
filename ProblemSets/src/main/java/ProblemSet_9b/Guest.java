@@ -16,17 +16,17 @@ public Guest(String f, String s, String a, String t) {
 	charges = new ArrayList<Charge>();
 }
 public void addCharge(Service s, double c) {
-	charges.add(new Charge(s,c));
+	charges.add(new Charge(s, c));
 }
 public double calculateTotalChargeWithoutVAT() {
-	int total = 0;
+	double total = 0;
 	for (Charge i : charges) {
 		total += i.getCharge();
 	}
 	return total;
 }
 public double calculateVATChargeAtRate(VATRate r) {
-	double totalvat= 0;
+	double totalvat = 0;
 	for (Charge i : charges) {
 		if (i.getService().getRate() == r) {
 		totalvat += i.calculateVAT();

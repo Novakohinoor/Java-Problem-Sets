@@ -6,7 +6,6 @@ import java.io.IOException;
 
 public class Counting {
 public Counting() {
-	
 }
 public String readTextFile(String file) {
 	int i = 1;
@@ -14,14 +13,14 @@ public String readTextFile(String file) {
 	File fileob = new File(file);
 		try {
 	Scanner readfile = new Scanner(fileob);
-	while(readfile.hasNextLine()) {
+	while (readfile.hasNextLine()) {
 		fileread.append(readfile.nextLine() + " : " + i + "\n");
 		i++;
 	}
 	readfile.close();
 	return fileread.toString();
 	}
-		catch(FileNotFoundException e) {	
+		catch (FileNotFoundException e) {	
 			return "file not found";
 	}
 }

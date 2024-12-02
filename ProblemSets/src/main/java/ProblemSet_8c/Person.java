@@ -4,7 +4,7 @@ public class Person {
 private String forname;
 private String surname;
 private int age;
-public Person(String forname, String surname, int age){
+public Person(String forname, String surname, int age) {
 	this.forname = forname;
 	this.surname = surname;
 	this.age = age;

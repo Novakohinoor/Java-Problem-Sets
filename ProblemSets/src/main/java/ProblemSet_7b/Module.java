@@ -2,8 +2,8 @@ package ProblemSet_7b;
 
 public class Module {
 private String name;
-private static final String NAME_CHECK = "COM" +
-"[0-9]{4}";
+private static final String NAME_CHECK = "COM"
++ "[0-9]{4}";
 public Module(String name) {
 	this.name = name;
 }

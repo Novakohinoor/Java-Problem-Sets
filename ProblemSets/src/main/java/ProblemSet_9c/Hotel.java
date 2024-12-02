@@ -15,7 +15,7 @@ public void addGuest(IGuest guests) {
 public String getName() {
 	return name;
 }
-public List<IGuest> getGuests(){
+public List<IGuest> getGuests() {
 	return guests;
 }
 public String printGuestList() {

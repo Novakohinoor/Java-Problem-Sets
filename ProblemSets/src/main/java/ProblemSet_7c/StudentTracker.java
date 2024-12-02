@@ -4,7 +4,7 @@ import java.util.ArrayList;
 import java.util.HashMap;
 
 public class StudentTracker {
-	List<Student> studentList;
+	private List<Student> studentList;
 	HashMap<Integer, Student>  moduleList;
 public StudentTracker() {
 	studentList = new ArrayList<Student>();
@@ -21,12 +21,12 @@ private void initialiseMap() {
 	}
 }
 public String printStudents() {
-	StringBuilder Students = new StringBuilder();
+	StringBuilder students = new StringBuilder();
 	for (Student i : studentList) {
-		Students.append(i.getName() + 
-		"(" + Integer.toString(i.getUrn()) + ")\n");
+		students.append(i.getName()
+		+ "(" + Integer.toString(i.getUrn()) + ")\n");
 	}
-	return  Students.toString();
+	return students.toString();
 }
 public String printModules(int urn) {
 	StringBuilder modules = new StringBuilder();
@@ -34,6 +34,4 @@ public String printModules(int urn) {
 	return "URN " + urn + " is enrolled in:\n"
 	+ modules.toString();
 }
-	
-
 }

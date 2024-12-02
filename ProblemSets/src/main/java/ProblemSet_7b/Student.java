@@ -3,7 +3,7 @@ import java.util.ArrayList;
 public class Student {
 	private String name;
 	private String urn;
-	private static final String 
+	private static final String
 	CHECK_URN = "[0-9]{5}";
 	private ArrayList<Module> modulename;
 	public Student(String name, String urn) {
@@ -13,7 +13,6 @@ public class Student {
 	}
 	public String printModules() {
 		String output = "";
-		
 		for (int i = 0; i < modulename.size(); i++) {
 			if (!modulename.isEmpty()) {
 				output += modulename.get(i).getName();
@@ -39,5 +38,4 @@ public class Student {
 	public String getName() {
 		return name;
 	}
-	
 }

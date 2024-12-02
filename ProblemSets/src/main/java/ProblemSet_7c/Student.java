@@ -5,7 +5,7 @@ import java.util.List;
 public class Student {
 	private String name;
 	private String urn;
-	private static final String 
+	private static final String
 	CHECK_URN = "[0-9]{5}";
 	private List<Module> modulename;
 	public Student(String name, String urn) {
@@ -15,14 +15,13 @@ public class Student {
 	}
 	public String printModules() {
 		StringBuilder module = new StringBuilder();
-		
 		for (Module m : modulename) {
 			if (!modulename.isEmpty()) {
 				module.append(m.getName());
 			}
-			   module.append(", ");	
+			   module.append(", ");
 			}
-   module.setLength(module.length() - 2);	
+   module.setLength(module.length() - 2);
 	return module.toString();
 	}
 	public void addModuleList(Module m) {
@@ -40,8 +39,7 @@ public class Student {
 	public String getName() {
 		return name;
 	}
-	public void addmoduleList(List<Module> m){
+	public void addmoduleList(List<Module> m) {
 		modulename = new ArrayList<>(m);
-	}
-	
+	}	
 }
