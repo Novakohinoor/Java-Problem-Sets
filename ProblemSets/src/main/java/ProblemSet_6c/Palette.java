@@ -5,7 +5,7 @@ import java.util.HashMap;
 
 public class Palette {
 private P_COLOUR[] primaryColours;
-private HashMap<String, P_COLOUR[]> mixedcolour 
+private HashMap<String, P_COLOUR[]> mixedcolour
 = new HashMap<String, P_COLOUR[]>();
 public Palette() {
 	primaryColours = new P_COLOUR[3];
@@ -29,7 +29,7 @@ public String getColours() {
 		  }
 		}
 	StringBuilder str = new StringBuilder();
-	if(!empty) {
+	if (!empty) {
 	for (int i = 0; i < primaryColours.length; i++) {
 		if (primaryColours[i] != null) {
 		str.append(primaryColours[i]);
@@ -50,7 +50,7 @@ public String mixColours() {
    StringBuilder str = new StringBuilder("");
    mixedcolour.put("GREEN", new P_COLOUR[]
 		   {P_COLOUR.BLUE, P_COLOUR.YELLOW, null});
-   mixedcolour.put("PURPLE", new P_COLOUR[] 
+   mixedcolour.put("PURPLE", new P_COLOUR[]
 		   {P_COLOUR.RED, P_COLOUR.BLUE, null});
    mixedcolour.put("ORANGE", new P_COLOUR[]
 		   {P_COLOUR.RED, P_COLOUR.YELLOW, null});

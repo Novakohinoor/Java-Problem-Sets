@@ -6,7 +6,7 @@ private String name;
 private VATRate rate;
 private static final String CODE_CHECK = "[A-Z]{4}[0-9]{5}";
 public Service(String code, String name, VATRate rate) {
-	if (code.matches(CODE_CHECK) 
+	if (code.matches(CODE_CHECK)
 			&& (code != null && name != null)) {
 	this.code = code;
 	this.name = name;

@@ -34,5 +34,5 @@ public String getColours() {
 		output += "No colours added";
 	}
 	return output;
-} 
+}
 }

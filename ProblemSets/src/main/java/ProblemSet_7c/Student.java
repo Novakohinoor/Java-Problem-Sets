@@ -41,5 +41,5 @@ public class Student {
 	}
 	public void addmoduleList(List<Module> m) {
 		modulename = new ArrayList<>(m);
-	}	
+	}
 }

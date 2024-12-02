@@ -21,8 +21,7 @@ public String readTextFile(String file) {
 			breakLine(line);
 		}
 		reader.close();
-	}
-	catch(FileNotFoundException e) {
+	} catch (FileNotFoundException e) {
 		return "mango mango (those who know)";
 	}
 	return filecontent.toString();

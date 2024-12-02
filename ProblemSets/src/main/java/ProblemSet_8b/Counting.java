@@ -2,7 +2,6 @@ package ProblemSet_8b;
 import java.io.File;
 import java.io.FileNotFoundException;
 import java.util.Scanner;
-import java.io.IOException;
 
 public class Counting {
 public Counting() {
@@ -19,8 +18,7 @@ public String readTextFile(String file) {
 	}
 	readfile.close();
 	return fileread.toString();
-	}
-		catch (FileNotFoundException e) {	
+	} catch (FileNotFoundException e) {	
 			return "file not found";
 	}
 }

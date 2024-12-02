@@ -5,7 +5,7 @@ import java.util.HashMap;
 
 public class StudentTracker {
 	private List<Student> studentList;
-	HashMap<Integer, Student>  moduleList;
+	private HashMap<Integer, Student> moduleList;
 public StudentTracker() {
 	studentList = new ArrayList<Student>();
 	moduleList = new HashMap<Integer, Student>();
