@@ -6,14 +6,14 @@ import java.util.Scanner;
 public class Counting {
 public Counting() {
 }
+private int i = 1;
 public String readTextFile(String file) {
-	int i = 1;
 	StringBuilder fileread = new StringBuilder();
 	File fileob = new File(file);
 		try {
 	Scanner readfile = new Scanner(fileob);
 	while (readfile.hasNextLine()) {
-		fileread.append(readfile.nextLine() + " : " + i + "\n");
+		fileread.append(displayLine(readfile.nextLine(), i));
 		i++;
 	}
 	readfile.close();
@@ -23,6 +23,6 @@ public String readTextFile(String file) {
 	}
 }
 public String displayLine(String line, int counter) {
-	return line;
+	return line + " : " + counter + "\n";
 }
 }
