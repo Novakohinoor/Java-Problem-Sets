@@ -6,8 +6,8 @@ public class Guest implements IGuest {
 private String forename; //Guest forename
 private String surname; //Guest surname
 private String address; //Guest's address
-private String telephone;//Guest Phone number
-private List<Charge> charges; /*a list of Charges to 
+private String telephone; //Guest Phone number
+private List<Charge> charges; /*a list of Charges to
 store different charges*/
 public Guest(String f, String s, String a, String t) {
 	this.forename = f;
