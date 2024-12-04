@@ -11,7 +11,8 @@ public Charge(Service service, double charge) {
 		throw new IllegalArgumentException();
 	}
 }
-public double calculateVAT() {
+public double calculateVAT() { /*calculation the VAT based
+on the type of service chosen*/
 	return charge * (service.getRate().getRateNum());
 }
 public Service getService() {
